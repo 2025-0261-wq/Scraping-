@@ -36,7 +36,7 @@ with open("todos_los_libros.csv", "w", newline="", encoding="utf-8") as archivo:
     for libro in lista_de_productos:
         writer.writerow([libro["titulo"], libro["precio"], libro["url"], libro["imagen"]])
         
-ruta_csv = "/home/alvin/Escritorio/todos_los_libros.csv"
+ruta_csv = "todos_los_libros.csv"
 
 with open(ruta_csv, "w", newline="", encoding="utf-8") as archivo:
     writer = csv.writer(archivo)
@@ -46,4 +46,5 @@ with open(ruta_csv, "w", newline="", encoding="utf-8") as archivo:
         writer.writerow([libro["titulo"], libro["precio"], libro["url"], libro["imagen"]])
 
 print("Scraping completado. Se guardaron:", len(lista_de_productos), "productos.")
+
 print("Archivo creado: todos_los_libros.csv")
